@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "A one-thumb jumping game built with ArkTS and ArkUI."
+    },
+    {
+      "name": "entry_ability_desc",
+      "value": "HarmonyJump main ability"
+    },
+    {
+      "name": "entry_ability_label",
+      "value": "跳一跳"
+    }
+  ]
+}

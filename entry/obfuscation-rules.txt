@@ -1,0 +1,3 @@
+# Project specific obfuscation rules.
+# The release build in this project keeps obfuscation disabled so that the
+# sample source stays easy to inspect. Add rules here if obfuscation is enabled.

@@ -1,0 +1,43 @@
+HarmonyJump distribution verification
+=====================================
+
+Artifact : HarmonyJump-1.0.0-PLR-AL80-API26-debug-device-bound.hap
+Size     : 363,402 bytes
+SHA-256  : F3EE536A454BC98F7CC8BEE0DFE46DE5A2DC89D8E90935ABFB06EACC0B97DB51
+
+Signature verification (hap-sign-tool verify-app)
+--------------------------------------------------
+Digest verify result: true (SHA-256)
+verify: Verify success
+verify-app success
+
+Profile verification (hap-sign-tool verify-profile)
+---------------------------------------------------
+verify-profile success
+Type           : debug
+Bundle name    : com.example.harmonyjump
+Authorized devices : 2
+Valid from     : 2026-12-18
+Valid until    : 2027-12-18
+Issuer         : app_gallery
+
+Build facts
+-----------
+compatibleSdkVersion : 5.0.0(12)
+targetSdkVersion     : 5.0.0(12)
+compile SDK          : 26.0.1
+buildMode            : debug
+app version          : 1.0.0 (1000000)
+
+Device verification status
+--------------------------
+- Prior build of this app installed on PLR-AL80 / HarmonyOS 7.0.0.111 / API 26 via hdc.
+- Launch attempt was blocked by screen lock (10106102); no manual UI acceptance.
+- At packaging time hdc showed no connected target, so this exact HAP copy was not
+  re-installed or launched.
+
+Distribution status
+-------------------
+This package is DEBUG-signed and DEVICE-BOUND. It is NOT suitable for public
+distribution. A release certificate/profile and AppGallery (or enterprise)
+distribution are required for no-PC installation by arbitrary users.

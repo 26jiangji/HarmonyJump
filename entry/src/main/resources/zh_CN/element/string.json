@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "使用 ArkTS 与 ArkUI 打造的单指跳跃小游戏。"
+    },
+    {
+      "name": "entry_ability_desc",
+      "value": "跳一跳主页面"
+    },
+    {
+      "name": "entry_ability_label",
+      "value": "跳一跳"
+    }
+  ]
+}
